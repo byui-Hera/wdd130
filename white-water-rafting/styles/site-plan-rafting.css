@@ -1,0 +1,211 @@
+/* if you are using any Google fonts change the font names below to your fonts. 
+Any spaces in your font name should be replaced with a +. 
+Fonts are separated by a & */
+@import url('https://fonts.googleapis.com/css2?family=Rock+Salt&family=Roboto:wght@300;400;700&display=swap');
+
+:root {
+    /* Color Palette */
+    --primary-color: #6c584c;
+    --secondary-color: #a98467;
+    --accent1-color: #adc178;
+    --accent2-color: #dde5b6;
+
+    /* Fonts */
+    --heading-font: "Rock Salt", cursive;
+    --paragraph-font: "Roboto", sans-serif;
+
+    /* Text Colors */
+    --headline-color-on-white: #6c584c;
+    --headline-color-on-color: #dde5b6;
+
+    --paragraph-color-on-white: #3d332c;
+    --paragraph-color-on-color: #ffffff;
+
+    --paragraph-background-color: #a98467;
+
+    /* Navigation */
+    --nav-link-color: #6c584c;
+    --nav-background-color: #dde5b6;
+    --nav-hover-link-color: #ffffff;
+    --nav-hover-background-color: #adc178;
+}
+
+/* ---------- DO NOT CHANGE BELOW ---------- */
+
+body {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 4em;
+    font-size: 18px;
+    text-align: center;
+    background: #f8f6f1;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 300px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--heading-font);
+    color: var(--headline-color-on-white);
+}
+
+h2 {
+    text-align: center;
+}
+
+hr {
+    height: 3px;
+    margin: 35px 0;
+    background: var(--accent1-color);
+    border: none;
+}
+
+header {
+    padding: 1.5em;
+    background-color: var(--paragraph-background-color);
+}
+
+header h1,
+header h2 {
+    color: var(--headline-color-on-color);
+}
+
+p {
+    font-family: var(--paragraph-font);
+    color: var(--paragraph-color-on-white);
+    padding: 1em;
+}
+
+/* Color Palette Table */
+
+.colors {
+    width: 100%;
+    min-width: 350px;
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+.colors th {
+    background: #999;
+    padding: .5em;
+}
+
+.colors td {
+    width: 25%;
+    height: 60px;
+    font-family: var(--paragraph-font);
+    font-weight: bold;
+}
+
+.primary {
+    background: var(--primary-color);
+    color: white;
+}
+
+.secondary {
+    background: var(--secondary-color);
+    color: white;
+}
+
+.accent1 {
+    background: var(--accent1-color);
+}
+
+.accent2 {
+    background: var(--accent2-color);
+}
+
+/* Colored Paragraph */
+
+p.colored {
+    background: var(--paragraph-background-color);
+    color: var(--paragraph-color-on-color);
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Navigation */
+
+nav {
+    background: var(--nav-background-color);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 20px 35px;
+    font-family: var(--paragraph-font);
+    font-size: 1.1rem;
+    color: var(--nav-link-color);
+    transition: .3s;
+}
+
+nav a:hover {
+    background: var(--nav-hover-background-color);
+    color: var(--nav-hover-link-color);
+}
+
+/* Site Map */
+
+.sitemap {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(6, 15%);
+    grid-template-rows: 3em 1.5em 1.5em 3em;
+    grid-template-areas:
+        ". . home home . ."
+        ". . . top . ."
+        ". left left right right ."
+        "page2 page2 . . page3 page3";
+}
+
+.sitemap>div {
+    text-align: center;
+}
+
+.sm-home,
+.sm-page2,
+.sm-page3 {
+    background: #ccc;
+    line-height: 3em;
+}
+
+.sm-home {
+    grid-area: home;
+}
+
+.sm-page2 {
+    grid-area: page2;
+}
+
+.sm-page3 {
+    grid-area: page3;
+}
+
+.top {
+    grid-area: top;
+    border-left: 1px solid;
+}
+
+.left {
+    grid-area: left;
+    border-top: 1px solid;
+    border-left: 1px solid;
+}
+
+.right {
+    grid-area: right;
+    border-top: 1px solid;
+    border-right: 1px solid;
+}
