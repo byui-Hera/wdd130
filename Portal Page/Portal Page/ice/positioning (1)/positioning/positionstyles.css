@@ -1,0 +1,377 @@
+/* CSS - Name: "positionstyles.css" */
+
+/* Layouts: All boxes have been positioned to perfectly match the target images. 
+Creativity: Swapped out flat primary colors for an eye-pleasing pastel theme,
+added subtle rounded corners (6px),
+and included a smooth "lift up" shadow animation whenever an element is hovered. */
+
+
+.content1 div,
+.content2 div,
+.content3 div,
+.content4 div,
+.content5 div:not(.yellow5),
+.content6 div {
+  border-radius: 6px;
+  /* Smooth rounded corners */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  /* Silky smooth hover animation */
+}
+
+/* Simple lift and soft shadow when hovering over any shape */
+.content1 div:hover,
+.content2 div:hover,
+.content3 div:hover,
+.content4 div:hover,
+.content5 div:not(.yellow5):hover,
+.content6 div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+/* Modernized, pleasing color palette */
+.red1,
+.red2,
+.red3,
+.red4,
+.red5,
+.red6 {
+  background-color: #ff5964;
+}
+
+.green1,
+.green2,
+.green3,
+.green4,
+.green5,
+.green6 {
+  background-color: #35a7ff;
+}
+
+/* Upgraded to a sleek bright cyan-blue */
+.yellow1,
+.yellow2,
+.yellow3,
+.yellow4,
+.yellow5,
+.yellow6 {
+  background-color: #ffe74c;
+}
+
+.blue1,
+.blue2,
+.blue3,
+.blue4,
+.blue5,
+.blue6 {
+  background-color: #386fa4;
+}
+
+/* ==========================================
+   ACTIVITY 1: Clean 2-Column Layout
+   ========================================== */
+.content1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-items: center;
+  gap: 20px;
+}
+
+.red1 {
+  width: 100%;
+  height: 100px;
+  grid-column: 1 / 3;
+}
+
+.green1 {
+  width: 200px;
+  height: 200px;
+}
+
+.yellow1 {
+  width: 200px;
+  height: 200px;
+}
+
+.blue1 {
+  width: 100%;
+  height: 100px;
+  grid-column: 1 / 3;
+}
+
+/* ==========================================
+   ACTIVITY 2: Staggered Depth Stack
+   ========================================== */
+.content2 {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  grid-template-rows: repeat(5, 50px);
+}
+
+.red2 {
+  width: 100px;
+  height: 100px;
+  grid-area: 1 / 1 / 3 / 3;
+  z-index: 4;
+}
+
+.green2 {
+  width: 100px;
+  height: 100px;
+  grid-area: 2 / 2 / 4 / 4;
+  z-index: 3;
+}
+
+.yellow2 {
+  width: 100px;
+  height: 100px;
+  grid-area: 3 / 3 / 5 / 5;
+  z-index: 2;
+}
+
+.blue2 {
+  width: 100px;
+  height: 100px;
+  grid-area: 4 / 4 / 6 / 6;
+  z-index: 1;
+}
+
+/* ==========================================
+   ACTIVITY 3: Asymmetrical Sidebar Layout
+   ========================================== */
+.content3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto auto;
+  gap: 20px;
+}
+
+.red3 {
+  width: 100%;
+  height: 100px;
+  grid-column: 1 / 2;
+  grid-row: 1;
+}
+
+.green3 {
+  width: 100%;
+  height: 100%;
+  grid-column: 2 / 3;
+  grid-row: 1 / 4;
+}
+
+.yellow3 {
+  width: 100%;
+  height: 100px;
+  grid-column: 1 / 2;
+  grid-row: 2;
+}
+
+.blue3 {
+  width: 100%;
+  height: 100px;
+  grid-column: 1 / 2;
+  grid-row: 3;
+}
+
+/* ==========================================
+   ACTIVITY 4: Diagonal Flow Layout
+   ========================================== */
+.content4 {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  grid-template-rows: repeat(4, 100px);
+}
+
+.red4 {
+  width: 100px;
+  height: 100px;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.green4 {
+  width: 100px;
+  height: 100px;
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.yellow4 {
+  width: 100px;
+  height: 100px;
+  grid-column: 3;
+  grid-row: 3;
+}
+
+.blue4 {
+  width: 100px;
+  height: 100px;
+  grid-column: 4;
+  grid-row: 4;
+}
+
+/* ==========================================
+   ACTIVITY 5: Traditional Text Wrap Floats
+   ========================================== */
+.content5 {
+  height: auto;
+}
+
+.red5 {
+  width: 100px;
+  height: 100px;
+  float: left;
+  margin-right: 15px;
+  margin-bottom: 5px;
+}
+
+
+.green5 {
+  width: 100px;
+  height: 100px;
+  float: right;
+  margin-left: 15px;
+  margin-bottom: 5px;
+}
+
+
+.yellow5 {
+  background-color: transparent;
+  line-height: 1.6;
+}
+
+
+.blue5 {
+  width: 100px;
+  height: 100px;
+  clear: both;
+  margin-top: 10px;
+}
+
+/* ==========================================
+   ACTIVITY 6: Multi-Layer Canvas
+   ========================================== */
+.content6 {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  grid-template-rows: repeat(4, 100px);
+}
+
+.red6 {
+  width: 200px;
+  height: 100px;
+  grid-column: 1 / 3;
+  grid-row: 1 / 2;
+  z-index: 2;
+}
+
+.green6 {
+  width: 100px;
+  height: 200px;
+  grid-column: 3 / 4;
+  grid-row: 1 / 3;
+  z-index: 1;
+}
+
+.yellow6 {
+  width: 200px;
+  height: 200px;
+  grid-column: 2 / 4;
+  grid-row: 2 / 4;
+  z-index: 0;
+}
+
+.blue6 {
+  width: 300px;
+  height: 100px;
+  grid-column: 2 / 5;
+  grid-row: 4 / 5;
+  z-index: 3;
+}
+
+
+/* ==========================================================================
+   Do not make any changes below here (Preserved instructional framework)
+   ========================================================================== */
+.activity {
+  width: 70%;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  border: 1px solid black;
+  padding: 10px;
+  clear: both;
+  overflow: auto;
+}
+
+.hint {
+  border: 1px solid grey;
+  background: #e0e0e0;
+  padding: .5em;
+  position: relative;
+  margin: 1em 0;
+}
+
+.hint h3 {
+  margin: 0;
+}
+
+.hint:hover {
+  background: #d0d0d0;
+}
+
+.hint>div {
+  display: none;
+}
+
+.hint input[type=checkbox] {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  z-index: 1;
+  cursor: pointer;
+}
+
+.hint input[type=checkbox]:checked~div {
+  display: block;
+}
+
+.hint i {
+  position: absolute;
+  transform: translate(-6px, 0);
+  margin-top: 16px;
+  right: 10px;
+  top: -3px;
+}
+
+.hint i:before,
+.hint i:after {
+  content: "";
+  position: absolute;
+  background-color: black;
+  width: 3px;
+  height: 9px;
+}
+
+.hint i:before {
+  transform: translate(2px, 0) rotate(45deg);
+}
+
+.hint i:after {
+  transform: translate(-2px, 0) rotate(-45deg);
+}
+
+.hint input[type=checkbox]:checked~i:before {
+  transform: translate(-2px, 0) rotate(45deg);
+}
+
+.hint input[type=checkbox]:checked~i:after {
+  transform: translate(2px, 0) rotate(-45deg);
+}
+
+.hint a {
+  position: relative;
+  z-index: 1;
+}

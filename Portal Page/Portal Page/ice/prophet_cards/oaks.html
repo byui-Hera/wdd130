@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dallin H. Oaks</title>
+    <style>
+        /* Insert styles here, this is called an internal stylesheet  */
+        body {
+            background: #FFECD7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        
+        .card {
+            background-color: #008DB1;
+            border: 4px solid #004E63;
+            border-radius: 25px;
+            width: 350px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+
+        /* I added a new style because I wanted to do something different */
+        .card:hover {
+            transform: scale(1.02);
+            transition: 0.3s;
+        }
+
+
+        h1 {
+            color: #FFFFFE;
+            font-family: Helvetica, sans-serif;
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+
+        h2 {
+            color: #91E4FB;
+            font-family: Helvetica, sans-serif;
+            font-weight: normal;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+
+        img {
+            width: 240px;
+            border: 5px solid white;
+        }
+
+
+        ul {
+            color: #FFFFFE;
+            font-family: Helvetica, sans-serif;
+            text-align: left;
+            width: fit-content;
+            margin: 20px auto;
+        }
+
+
+        .quote {
+            color: #FFD783;
+            font-family: "Brush Script MT", cursive;
+            font-size: 1.5rem;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Insert HTML elements here -->
+    <div class="card">
+        <h1>Dallin H. Oaks</h1>
+        <h2>18th President of the Church of Jesus Christ of Latter-Day Saints</h2>
+        <img src="images/oaks.webp" alt="Dallin H. Oaks">
+        <ul>
+            <li>Born: Aug 12, 1932</li>
+            <li>Apostle: Apr 7, 1984</li>
+            <li>Prophet: Oct 14, 2025</li>
+        </ul>
+        <p class="quote">
+            The only permanent solution to the differences <br> that divide us is for all of us to follow our <br> Savior's teachings and to gradually become <br> as even as He is.
+        </p>
+    </div>
+</body>
+
+</html>
